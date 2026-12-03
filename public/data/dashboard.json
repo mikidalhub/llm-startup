@@ -1,9 +1,9 @@
 {
-  "asOfUtc": "2026-12-02T02:23:55.528Z",
+  "asOfUtc": "2026-12-03T07:14:49.466Z",
   "nextTradeEest": "2026-04-15 09:30 EEST",
-  "accountValue": 127100,
-  "cash": 34241,
-  "pnlDayPct": 1.74,
+  "accountValue": 126255,
+  "cash": 33742,
+  "pnlDayPct": 1.2,
   "positionsCount": 8,
   "modeLabel": "Free Tier – Demo Mode",
   "liveLabel": "Real-time Live Data"
