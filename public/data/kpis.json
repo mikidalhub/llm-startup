@@ -1,8 +1,8 @@
 {
-  "asOfUtc": "2026-12-21T15:15:56.875Z",
+  "asOfUtc": "2026-12-22T13:58:27.388Z",
   "cagrTargetPct": "12%-15%",
   "drawdownLimitPct": "-18%",
-  "winRatePct": "61%",
-  "sharpeProxy": "1.48",
+  "winRatePct": "58%",
+  "sharpeProxy": "1.35",
   "valueCoveragePct": "92%"
 }
